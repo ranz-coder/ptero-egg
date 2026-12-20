@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-set -u
+set -x
 
 echo "=========================================="
 echo "   INIT SYSTEM & HARDWARE DIAGNOSTICS"
